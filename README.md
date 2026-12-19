@@ -1,2 +1,2 @@
 # qure-revision-Parts1-5
-Qureo Revision (Cahpters 1 : 17)
+Qureo Revision (Chapters 1 : 17)
